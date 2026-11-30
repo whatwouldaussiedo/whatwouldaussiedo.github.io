@@ -1,17 +1,17 @@
 {
-  "visits": "1693",
-  "started": "860",
+  "visits": "1696",
+  "started": "863",
   "finished": "233",
   "locations": [
     {
       "code": "HK",
       "name": "Hong Kong",
-      "count": 2738
+      "count": 2760
     },
     {
       "code": "TW",
       "name": "Taiwan",
-      "count": 565
+      "count": 578
     },
     {
       "code": "GB",
