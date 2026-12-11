@@ -1,27 +1,27 @@
 {
-  "visits": "1891",
-  "started": "981",
-  "finished": "254",
+  "visits": "1906",
+  "started": "994",
+  "finished": "255",
   "locations": [
     {
       "code": "HK",
       "name": "Hong Kong",
-      "count": 3157
+      "count": 3259
     },
     {
       "code": "TW",
       "name": "Taiwan",
-      "count": 1447
+      "count": 1514
     },
     {
       "code": "JP",
       "name": "Japan",
-      "count": 631
+      "count": 648
     },
     {
       "code": "GB",
       "name": "United Kingdom",
-      "count": 402
+      "count": 424
     },
     {
       "code": "CA",
