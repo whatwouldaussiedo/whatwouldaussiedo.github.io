@@ -1,6 +1,6 @@
 {
-  "visits": "2023",
-  "started": "1067",
+  "visits": "2025",
+  "started": "1068",
   "finished": "268",
   "locations": [
     {
@@ -16,7 +16,7 @@
     {
       "code": "JP",
       "name": "Japan",
-      "count": 919
+      "count": 933
     },
     {
       "code": "GB",
@@ -26,7 +26,7 @@
     {
       "code": "CA",
       "name": "Canada",
-      "count": 281
+      "count": 283
     },
     {
       "code": "AU",
