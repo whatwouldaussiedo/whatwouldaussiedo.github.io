@@ -1,6 +1,6 @@
 {
-  "visits": "2055",
-  "started": "1084",
+  "visits": "2061",
+  "started": "1088",
   "finished": "274",
   "locations": [
     {
@@ -11,12 +11,12 @@
     {
       "code": "TW",
       "name": "Taiwan",
-      "count": 2122
+      "count": 2167
     },
     {
       "code": "JP",
       "name": "Japan",
-      "count": 934
+      "count": 950
     },
     {
       "code": "GB",
