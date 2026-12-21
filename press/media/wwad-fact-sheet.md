@@ -4,7 +4,7 @@
 - **Genre:** turn-based geopolitical strategy board game
 - **Platforms:** iPhone, iPad, Mac (App Store); browser (free to start: Australia, India and Japan)
 - **Developer:** Howard, solo developer from Hong Kong, based in London
-- **First release:** 12 November 2026 (iOS). Version 1.4: 27 December 2026
+- **First release:** 12 November 2026 (iOS). Version 1.4: 21 December 2026
 - **Price:** free to download; Australia and India are free to the end on Beginner and Standard, and Japan on Beginner. One purchase unlocks Israel, the UK, Japan on Standard, and Hard. No ads, no subscription.
 - **Languages:** English, Chinese (Hong Kong, Taiwan), Japanese, Korean, German, Spanish, French, Hindi, Arabic
 - **App Store:** https://apps.apple.com/app/apple-store/id6829206910?pt=129578392&ct=pocketgamer&mt=8
