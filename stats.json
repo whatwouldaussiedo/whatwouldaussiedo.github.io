@@ -1,12 +1,12 @@
 {
-  "visits": "2154",
-  "started": "1143",
-  "finished": "281",
+  "visits": "2156",
+  "started": "1145",
+  "finished": "282",
   "locations": [
     {
       "code": "HK",
       "name": "Hong Kong",
-      "count": 3891
+      "count": 3907
     },
     {
       "code": "TW",
@@ -16,7 +16,7 @@
     {
       "code": "JP",
       "name": "Japan",
-      "count": 1095
+      "count": 1124
     },
     {
       "code": "GB",
